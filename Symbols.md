@@ -1,0 +1,11 @@
+Symbols are a fundamental part of any programming system.
+
+## Cult Symbols
+
+This is a work in progress.
+
+`symbol-value@name-space:name-layer`
+
+This means `symbol-value:` is a keyword, a symbol referencing itself in the anonymous name-layer. This means `symbol-value` references the current scope first (rather than an absolute-namespace)
+
+Namespaces are typically `.` delimited (e.g. like java namespaces, but not backwards), and one should avoid indexing into them too often (better instead to import the name-space into the current scope or name-space; perhaps with renames).
